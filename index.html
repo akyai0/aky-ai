@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f7f5" />
+    <meta name="description" content="AKY AI — kendi yapay zekâ projenin başlangıç arayüzü." />
+    <title>AKY AI — Sohbet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Kenar menüsü">
+        <a class="brand" href="#" aria-label="AKY AI ana sayfa">
+          <span class="brand-mark">a</span><span>aky<span class="brand-light">ai</span></span>
+        </a>
+        <button class="new-chat" id="new-chat" type="button"><span class="plus">＋</span> Yeni sohbet</button>
+        <div class="side-label">MENÜ</div>
+        <nav class="nav-list">
+          <a class="nav-item active" href="#"><span class="nav-icon">◉</span> Sohbet</a>
+          <a class="nav-item muted" href="#" aria-disabled="true"><span class="nav-icon">▤</span> Geçmiş <span class="soon">yakında</span></a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="status-card"><span class="status-dot"></span><span><strong>Proje başlangıç aşamasında</strong><small>Bu arayüz henüz bir modele bağlı değil.</small></span></div>
+          <div class="profile"><span class="avatar">A</span><span><strong>AKY AI</strong><small>Kişisel proje</small></span><span class="profile-dots">···</span></div>
+        </div>
+      </aside>
+
+      <main class="main-panel">
+        <header class="topbar"><button class="mobile-brand" id="mobile-menu" aria-label="Menüyü aç">☰ <span>aky<span class="brand-light">ai</span></span></button><div class="model-pill"><span class="model-dot"></span> AKY AI <span class="pill-sub">· demo</span><span class="chevron">⌄</span></div><button class="top-action" type="button" title="Daha fazla">···</button></header>
+
+        <section class="conversation" id="conversation" aria-live="polite">
+          <div class="welcome" id="welcome">
+            <div class="welcome-orb"><span>a</span><i></i></div>
+            <p class="eyebrow">KENDİ YAPAY ZEKÂ PROJEN</p>
+            <h1>Merhaba, ben <span>AKY.</span></h1>
+            <p class="welcome-copy">Birlikte adım adım geliştireceğiz.<br />Bugün nereden başlayalım?</p>
+            <div class="suggestions">
+              <button class="suggestion" data-prompt="AKY AI projesinde sıradaki adım ne?">✳ <span><strong>Sıradaki adım</strong><small>Projeyi nasıl büyütürüz?</small></span><b>↗</b></button>
+              <button class="suggestion" data-prompt="Bana kendini tanıt.">◌ <span><strong>AKY'yi tanı</strong><small>Bu arayüz nasıl çalışıyor?</small></span><b>↗</b></button>
+            </div>
+            <p class="demo-note"><span>ⓘ</span> Şu an demo modunda. Gerçek yapay zekâ yanıtları için ayrıca bir model hizmeti bağlanmalı.</p>
+          </div>
+          <div class="messages" id="messages"></div>
+        </section>
+
+        <footer class="composer-wrap">
+          <form class="composer" id="chat-form">
+            <textarea id="message-input" rows="1" placeholder="AKY'ye bir mesaj yaz..." aria-label="Mesajınız"></textarea>
+            <div class="composer-tools"><span class="composer-hint">AKY AI demo · Yanıtlar örnek amaçlıdır</span><button class="send-button" id="send-button" type="submit" aria-label="Mesajı gönder" disabled><span>↑</span></button></div>
+          </form>
+          <p class="footer-note">AKY AI hata yapabilir. Önemli bilgileri kontrol et.</p>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
